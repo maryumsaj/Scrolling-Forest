@@ -1,16 +1,7 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #293b2f;
-  color: white;
+* body {
+  background: #273222;
+  background-image: url("assets/images/ ");
+  color: rgb(224, 217, 208);
   font-family: 'Times New Roman', Times, serif;
 }
 
@@ -39,6 +30,38 @@ body {
   position: sticky;
   top: 0;
   overflow: hidden;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.scene h2 {
+  font-size: clamp(35px, 6vw, 80px);
+}
+
+.scene-one {
+  background-image: url("assets/images/ ");
+}
+
+.scene-two {
+  background-image: url("assets/images/ ");
+}
+
+.scene-three {
+  background-image: url("assets/images/ ");
+}
+
+.scene.active {
+  opacity: 1;
 }
 
 .scene {
