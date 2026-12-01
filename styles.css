@@ -30,6 +30,21 @@ p:hover {
   color: rgb(255, 255, 254);
 }
 
+button:active,
+h1:active {
+  color: rgb(255, 255, 254);
+}
+
+button:active,
+h2:active {
+  color: rgb(255, 255, 254);
+}
+
+button:active,
+p:active {
+  color: rgb(255, 255, 254);
+}
+
 .animation-section {
   height: 300vh;
   position: relative;
