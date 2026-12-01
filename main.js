@@ -1,6 +1,14 @@
 const section = document.querySelector(".animation-section");
 const scenes = document.querySelectorAll(".scene");
 
+const div = document.getElementById('jsCursor');
+div.addEventListener('mouseover', function() {
+    div.style.cursor = 'pointer';
+});
+div.addEventListener('mouseout', function() {
+    div.style.cursor = 'default';
+});
+
 function updateAnimation() {
   const rect = section.getBoundingClientRect();
 
