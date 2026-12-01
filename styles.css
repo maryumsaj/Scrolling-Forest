@@ -48,19 +48,20 @@
 }
 
 .scene-one {
-  background-image: url("step.jpg") style="width:100%";
+  background-image: url("step.jpg");
+  background-size: cover;
 }
 
 .scene-two {
-  background-image: url("path.jpg") style="width:100%";
+  background-image: url("path.jpg");
 }
 
 .scene-three {
-  background-image: url("breath.jpg") style="width:100%";
+  background-image: url("breath.jpg");
 }
 
 .scene-four {
-  background-image: url("wish.jpg") style="width:100%";
+  background-image: url("wish.jpg");
 }
 
 .scene.active {
