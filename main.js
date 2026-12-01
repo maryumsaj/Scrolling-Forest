@@ -37,6 +37,7 @@ const div = document.getElementById('jsCursor');
 div.addEventListener('mouseover', function() {
     div.style.cursor = 'pointer';
 });
+
 div.addEventListener('mouseout', function() {
     div.style.cursor = 'default';
 });
