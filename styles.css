@@ -5,7 +5,7 @@
   font-family: 'Times New Roman', Times, serif;
 }
 
-.intro, .ending {
+.intro {
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -15,7 +15,7 @@
   gap: 20px;
 }
 
-.intro h1, .ending h1 {
+.intro h1 {
   font-size: clamp(40px, 8vw, 100px);
 }
 
