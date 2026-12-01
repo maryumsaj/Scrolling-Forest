@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #293b2f;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.intro, .ending {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.intro h1, .ending h1 {
+  font-size: clamp(40px, 8vw, 100px);
+}
+
+.animation-section {
+  height: 300vh;
+  position: relative;
+}
+
+.sticky {
+  height: 100vh;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.scene h2 {
+  font-size: clamp(35px, 6vw, 80px);
+}
+
+.scene-one {
+  background-image: url("images/scene1.png");
+}
+
+.scene-two {
+  background-image: url("images/scene2.png");
+}
+
+.scene-three {
+  background-image: url("images/scene3.png");
+}
+
+.scene.active {
+  opacity: 1;
+}
