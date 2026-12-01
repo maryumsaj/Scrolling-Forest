@@ -6,7 +6,6 @@
 
 .intro {
   height: 100vh;
-  background-image: url("step.jpg");
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -49,47 +48,19 @@
 }
 
 .scene-one {
+  background-image: url("step.jpg");
+}
+
+.scene-two {
   background-image: url("path.jpg");
 }
 
-.scene-two {
+.scene-three {
   background-image: url("breath.jpg");
 }
 
-.scene-three {
+.scene-four {
   background-image: url("wish.jpg");
-}
-
-.scene.active {
-  opacity: 1;
-}
-
-.scene {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  opacity: 0;
-  transition: opacity 0.4s ease;
-  background-size: cover;
-  background-position: center;
-}
-
-.scene h2 {
-  font-size: clamp(35px, 6vw, 80px);
-}
-
-.scene-one {
-  background-image: url("images/scene1.png");
-}
-
-.scene-two {
-  background-image: url("images/scene2.png");
-}
-
-.scene-three {
-  background-image: url("images/scene3.png");
 }
 
 .scene.active {
