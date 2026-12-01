@@ -1,12 +1,12 @@
 * body {
   background: #273222;
-  background-image: url("assets/images/ ");
   color: rgb(224, 217, 208);
   font-family: 'Times New Roman', Times, serif;
 }
 
 .intro {
   height: 100vh;
+  background-image: url("step.jpg");
   display: flex;
   flex-direction: column;
   justify-content: center;
