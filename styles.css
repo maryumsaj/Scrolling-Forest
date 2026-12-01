@@ -18,6 +18,10 @@
   font-size: clamp(40px, 8vw, 100px);
 }
 
+h1:hover {
+  color: red;
+}
+
 .animation-section {
   height: 300vh;
   position: relative;
