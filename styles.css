@@ -66,3 +66,7 @@
 .scene.active {
   opacity: 1;
 }
+
+.ending {
+  background: 273222;
+}
