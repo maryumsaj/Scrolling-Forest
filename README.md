@@ -9,3 +9,5 @@ The concept began with the idea of a mysterious forest, stemming from the idea o
 Audio is generated, and illustrations were created by hand.
 
 
+AI Use Note:
+Ai was used to help explain JavaScript functions and resolve potential issues. I adjusted the code and tested each part to best fit the project and concept I was looking for.
