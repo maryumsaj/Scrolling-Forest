@@ -3,40 +3,116 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>The Forest</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+<body class="locked">
 
-<body>
+  <div id="entry">
+    <h1 class="entry-title">The Forest</h1>
+    <button id="walk-in">Walk In</button>
+    <p id="entry-status"></p>
+  </div>
 
-  <section class="intro">
-    <h1>As I walk into the forest...</h1>
-    <p>scroll down to continue</p>
-  </section>
+  <div id="volume-control">
+    <label for="vol">&#9834;</label>
+    <input type="range" id="vol" min="0" max="100" value="40">
+  </div>
 
-  <section class="animation-section">
-    <div class="sticky">
+  <div class="vignette" aria-hidden="true"></div>
+  <svg class="grain" aria-hidden="true" width="100%" height="100%">
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/></filter>
+    <rect width="100%" height="100%" filter="url(#noise)"/>
+  </svg>
 
-      <div class="scene scene-one">
-        <h2>Grazing my feet on the path</h2>
-      </div>
+  <div class="particles" aria-hidden="true">
+    <div class="leaf" style="--x:8%;--dur:18s;--delay:0s;--drift:40px;--rot:400deg;--size:8px"></div>
+    <div class="leaf" style="--x:22%;--dur:22s;--delay:-5s;--drift:-30px;--rot:-300deg;--size:11px"></div>
+    <div class="leaf" style="--x:38%;--dur:16s;--delay:-8s;--drift:60px;--rot:500deg;--size:6px"></div>
+    <div class="leaf" style="--x:52%;--dur:20s;--delay:-3s;--drift:-50px;--rot:-450deg;--size:13px"></div>
+    <div class="leaf" style="--x:67%;--dur:24s;--delay:-12s;--drift:35px;--rot:380deg;--size:7px"></div>
+    <div class="leaf" style="--x:80%;--dur:17s;--delay:-7s;--drift:-45px;--rot:-350deg;--size:11px"></div>
+    <div class="leaf" style="--x:92%;--dur:21s;--delay:-2s;--drift:55px;--rot:420deg;--size:9px"></div>
+  </div>
 
-      <div class="scene scene-two">
-        <h2>I take a breath and turn</h2>
-      </div>
-
-      <div class="scene scene-three">
-        <h2>Wishing you were there to follow</h2>
-      </div>
-
-      <div class="scene scene-four">
-        <h2>Wishing you would take my hand</h2>
-      </div>
-
+  <section class="panel" data-scene="intro">
+    <div class="scene-frame intro-frame">
+      <h1 class="intro-title">As I walk into the forest...</h1>
+      <div class="fog-layer intro-fog" aria-hidden="true"></div>
     </div>
   </section>
 
-  <script src="main.js" defer></script>
+  <section class="panel" data-scene="one">
+    <div class="scene-frame">
+      <img class="scene-img" data-src="assets/images/step.jpg" alt="" draggable="false">
+      <div class="scene-text">
+        <h2>
+          <span class="word">Grazing</span>
+          <span class="word">my</span>
+          <span class="word">feet</span>
+          <span class="word">on</span>
+          <span class="word">the</span>
+          <span class="word">path</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="two">
+    <div class="scene-frame">
+      <img class="scene-img" data-src="assets/images/path.jpg" alt="" draggable="false">
+      <div class="scene-text">
+        <h2>
+          <span class="word">I</span>
+          <span class="word">take</span>
+          <span class="word">a</span>
+          <span class="word">breath</span>
+          <span class="word">and</span>
+          <span class="word">turn</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="three">
+    <div class="scene-frame">
+      <img class="scene-img" data-src="assets/images/breath.jpg" alt="" draggable="false">
+      <div class="scene-text">
+        <h2>
+          <span class="word">Wishing</span>
+          <span class="word">you</span>
+          <span class="word">were</span>
+          <span class="word">there</span>
+          <span class="word">to</span>
+          <span class="word">follow</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="four">
+    <div class="scene-frame">
+      <img class="scene-img" data-src="assets/images/wish.jpg" alt="" draggable="false">
+      <div class="scene-text">
+        <h2>
+          <span class="word">Wishing</span>
+          <span class="word">you</span>
+          <span class="word">would</span>
+          <span class="word">take</span>
+          <span class="word">my</span>
+          <span class="word">hand</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="outro">
+    <div class="scene-frame">
+      <p class="outro-text">...</p>
+    </div>
+  </section>
+
+  <canvas id="trail" aria-hidden="true"></canvas>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
