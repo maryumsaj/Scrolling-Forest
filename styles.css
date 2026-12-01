@@ -56,8 +56,6 @@ h1:hover {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 100vh;
-  width: 100vh;
 }
 
 .scene-two {
@@ -65,8 +63,6 @@ h1:hover {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 100vh;
-  width: 100vh;
 }
 
 .scene-three {
@@ -74,8 +70,6 @@ h1:hover {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 100vh;
-  width: 100vh;
 }
 
 .scene-four {
@@ -83,8 +77,6 @@ h1:hover {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 100vh;
-  width: 100vh;
 }
 
 .scene.active {
