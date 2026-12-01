@@ -19,7 +19,15 @@
 }
 
 h1:hover {
-  color: rgb(64, 19, 19);
+  color: rgb(255, 255, 254);
+}
+
+h2:hover {
+  color: rgb(255, 255, 254);
+}
+
+p:hover {
+  color: rgb(255, 255, 254);
 }
 
 .animation-section {
