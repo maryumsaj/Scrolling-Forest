@@ -49,15 +49,15 @@
 }
 
 .scene-one {
-  background-image: url("assets/images/ ");
+  background-image: url("path.jpg");
 }
 
 .scene-two {
-  background-image: url("assets/images/ ");
+  background-image: url("breath.jpg");
 }
 
 .scene-three {
-  background-image: url("assets/images/ ");
+  background-image: url("wish.jpg");
 }
 
 .scene.active {
